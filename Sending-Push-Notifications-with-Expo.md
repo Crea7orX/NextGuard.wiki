@@ -1,5 +1,3 @@
-# Sending Push Notifications with Expo (General Guide)
-
 This guide describes how to send push notifications to Expo clients using Expo's HTTP API. It is language-agnostic and contains curl and Node.js fetch examples.
 
 ## Overview

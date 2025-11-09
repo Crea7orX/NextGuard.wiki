@@ -224,12 +224,12 @@ Redirect to /(tabs)
 ┌─────────────────────────────────────────────────┐
 │               Error Boundaries                  │
 ├─────────────────────────────────────────────────┤
-│  • Network errors → Retry with backoff         │
-│  • 401 Unauthorized → Redirect to sign in      │
-│  • 403 Forbidden → Show error message          │
-│  • 404 Not Found → No retry                    │
-│  • 500 Server Error → No retry                 │
-│  • Email not verified → Redirect to verify     │
+│  • Network errors → Retry with backoff          │
+│  • 401 Unauthorized → Redirect to sign in       │
+│  • 403 Forbidden → Show error message           │
+│  • 404 Not Found → No retry                     │
+│  • 500 Server Error → No retry                  │
+│  • Email not verified → Redirect to verify      │
 └─────────────────────────────────────────────────┘
 ```
 
